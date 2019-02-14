@@ -13,6 +13,6 @@ All components covered under separate headings below
 ## Arduino Uno
 This is the main control board, it sits underneath the motor shield. 
 
-The current pin mapping is as follows:
+The current pin mapping is as follows (This diagram can be found in the `img` directory of the repository):
 
 ![Pinout diagram for the robot's Arduino Uno](https://github.com/SamGriffen/ArduinoAVC/blob/master/img/pinout.png)
