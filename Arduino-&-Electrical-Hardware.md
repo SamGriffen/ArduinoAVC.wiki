@@ -61,3 +61,9 @@ When this pin is pulled `HIGH`, the LED will glow blue. There is already a 220 O
 
 ### DIP Switch
 This switch is intended to be used to switch between different modes in the robot software. They are connected to analog pins as per the pinout diagram, however the analog pins must be configured as pin mode `INPUT_PULLUP`, and must be read as digital pins. The fact that they are to be configured with internal pullup resistors means that the reading will be inverted. When pin 5 reads `HIGH`, switch 1 is off, when it reads `LOW`, the switch is connected.
+
+## Battery
+The battery in the robot is a 2S LiPo. Specifically, the design is built around [this battery from HobbyKing](https://hobbyking.com/en_us/zippy-compact-1300mah-2s-40c-lipo-pack.html), but any battery with similar specs should work.
+
+## Chassis
+As mentioned in the README, the model for the robot can be found [through this link](https://cad.onshape.com/documents/133903e00d8b23c78422a35f/w/250ed48e5c9fe003dc7c9450/e/bf2632119127f12285309154).
