@@ -11,5 +11,9 @@ The robot has a few different programs loaded onto it. The active program can be
 3: Currently unset
 ```
 
+Both line following programs will do a calibration cycle before properly activating. This is indicated by the blue LED near the DIP Switch - While this is on the robot is calibrating, ensure that every sensor on the line sensor array passes over both the line and the surface with no line.
+
+NOTE: Please reset the robot after changing the selected programs. It should work without a reset, but I cannot promise predictable behaviour.
+
 ## 3D Model
 A model of the robot and all its components can be found here: https://cad.onshape.com/documents/133903e00d8b23c78422a35f/w/250ed48e5c9fe003dc7c9450/e/bf2632119127f12285309154
