@@ -7,6 +7,7 @@ The robot has the following components:
 - A small piece of perfboard with power connections, a toggle switch, a status LED, and a small two way DIP switch.  There is a row of headers on this perfboard to interface with these components.
 - A 2S LiPo
 - 3D printed chassis
+- A Pololu QTR sensor array.
 
 All components covered under separate headings below
 
@@ -67,3 +68,9 @@ The battery in the robot is a 2S LiPo. Specifically, the design is built around 
 
 ## Chassis
 As mentioned in the README, the model for the robot can be found [through this link](https://cad.onshape.com/documents/133903e00d8b23c78422a35f/w/250ed48e5c9fe003dc7c9450/e/bf2632119127f12285309154).
+
+## Sensor Array
+The line sensor is a pololu ATR array - Unsure of exactly what type, but one of [these](https://www.pololu.com/product/961). 
+
+It is worth noting that the little SMT reflectance sensors that are mounted to the array are easily knocked off. They are easy enough to replace, they are 'QRE1113GR
+SMT Reflective Object Sensors', I found an eBay link for them [here](https://www.ebay.com/itm/10-x-QRE1113GR-SOP-4-SMT-Reflective-Object-Sensor/183223752701?hash=item2aa8fc97fd:g:P6gAAOSwZNBa-Doz), but I am sure they can be found in many other places.
