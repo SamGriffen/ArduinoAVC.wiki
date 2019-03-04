@@ -1,13 +1,13 @@
 The robot has the following components:
 
-- [The main Arduino Uno.](#arduino-uno)
-- A motor shield that appears to be a custom Victoria motor driver board, Arthur can probably tell us more about this.
-- Three Sharp IR ranging sensors.
-- Two Pololu micro metal gearmotors, unsure on gear ratio.
-- A small piece of perfboard with power connections, a toggle switch, a status LED, and a small two way DIP switch.  There is a row of headers on this perfboard to interface with these components.
-- A 2S LiPo
-- 3D printed chassis
-- A Pololu QTR sensor array.
+- [The main Arduino Uno](#arduino-uno)
+- [Motor Shield](#motor-shield). This appears to be a custom Victoria motor driver board, Arthur can probably tell us more about this.
+- [Sharp IR ranging sensors](#sharp-ir-sensors)
+- [Pololu Metal Gearmotors](#motors)
+- [A small piece of perfboard](#perfboard). Provides power connections, a toggle switch, a status LED, and a small two way DIP switch.  There is a row of headers on this perfboard to interface with these components.
+- [A 2S LiPo](#battery)
+- [3D printed chassis](#chassis)
+- [A Pololu QTR sensor array](#sensor-array)
 
 All components covered under separate headings below
 
@@ -33,9 +33,9 @@ I have not yet tested these, but they appear to be [these "GP2Y0A41SK0F" Sharp I
 The sensors are connected to analog pins as per the pinout diagram provided above [(Also available here)](https://github.com/SamGriffen/ArduinoAVC/blob/master/img/pinout.png).
 
 ## Motors
-The motors are simple DC micro gearmotors, likely on of [these](https://www.pololu.com/category/60/micro-metal-gearmotors).
+The motors are simple DC micro gearmotors, likely one of [these](https://www.pololu.com/category/60/micro-metal-gearmotors).
 
-## Perfboard Components
+## Perfboard
 I have put together a piece of perfboard containing a toggle switch for controlling power from the battery, a status LED, and a two way DIP switch. This can be found on the same mount as the XT60 battery connector.
 
 These components are interfaced with the row of female header pins at the top of the board. Pin 0 has been labelled, but if the label is missing, it is the furthest pin in the header at the toggle switch side.
