@@ -1,4 +1,4 @@
-The robot has the following components:
+The robot has the following components (Links will focus on the appropriate heading):
 
 - [The main Arduino Uno](#arduino-uno)
 - [Motor Shield](#motor-shield). This appears to be a custom Victoria motor driver board, Arthur can probably tell us more about this.
