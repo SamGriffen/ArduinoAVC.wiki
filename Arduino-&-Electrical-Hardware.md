@@ -1,6 +1,6 @@
 The robot has the following components:
 
-- The main Arduino Uno.
+- [The main Arduino Uno.](#arduino-uno)
 - A motor shield that appears to be a custom Victoria motor driver board, Arthur can probably tell us more about this.
 - Three Sharp IR ranging sensors.
 - Two Pololu micro metal gearmotors, unsure on gear ratio.
